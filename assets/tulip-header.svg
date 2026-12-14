@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4f7"/><stop offset=".52" stop-color="#fce4ec"/><stop offset="1" stop-color="#f7d7e4"/></linearGradient>
+  <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7a9c4"/><stop offset="1" stop-color="#d96b98"/></linearGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bbd9b"/><stop offset="1" stop-color="#5f9475"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+<circle cx="1000" cy="40" r="150" fill="#fff" opacity=".24"/><circle cx="180" cy="310" r="190" fill="#fff" opacity=".22"/>
+<g opacity=".34" fill="none" stroke="#c78aa3" stroke-width="2"><path d="M0 72 Q150 20 280 75 T560 70"/><path d="M720 300 Q900 230 1200 280"/></g>
+<g transform="translate(150 20)">
+ <path d="M105 285 Q112 190 100 112" stroke="#638f75" stroke-width="7" fill="none"/>
+ <path d="M105 235 Q40 180 28 220 Q48 270 105 235" fill="url(#leaf)"/>
+ <path d="M105 260 Q155 195 185 225 Q170 270 105 260" fill="url(#leaf)"/>
+ <path d="M100 120 C55 85 60 35 100 54 C110 5 155 15 147 62 C190 40 205 90 145 125 C130 139 112 139 100 120Z" fill="url(#petal)"/>
+ <path d="M100 120 Q120 145 145 125" stroke="#c65d89" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(920 50) scale(.82)">
+ <path d="M105 285 Q112 190 100 112" stroke="#638f75" stroke-width="7" fill="none"/>
+ <path d="M105 235 Q40 180 28 220 Q48 270 105 235" fill="url(#leaf)"/>
+ <path d="M105 260 Q155 195 185 225 Q170 270 105 260" fill="url(#leaf)"/>
+ <path d="M100 120 C55 85 60 35 100 54 C110 5 155 15 147 62 C190 40 205 90 145 125 C130 139 112 139 100 120Z" fill="url(#petal)"/>
+</g>
+<g fill="#fff" opacity=".75"><circle cx="360" cy="65" r="3"/><circle cx="400" cy="95" r="2"/><circle cx="810" cy="70" r="3"/><circle cx="760" cy="270" r="2"/><circle cx="520" cy="290" r="3"/></g>
+<text x="600" y="148" text-anchor="middle" font-family="Georgia,serif" font-size="48" fill="#8f4568" letter-spacing="2">UTKARSHA DOKE</text>
+<text x="600" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#9d6480" letter-spacing="4">COMPUTER ENGINEERING • CREATIVE BUILDER</text>
+<text x="600" y="230" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#a66c86" font-style="italic">growing ideas, one project at a time  ✿</text>
+</svg>
